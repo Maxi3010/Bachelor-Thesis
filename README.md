@@ -48,3 +48,7 @@ Place the raw dataset at:
 ```text
 data/Loan_Default.csv
 ```
+
+Dataset source:
+
+[Loan Default Dataset on Kaggle](https://www.kaggle.com/datasets/yasserh/loan-default-dataset)
