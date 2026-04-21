@@ -1,0 +1,780 @@
+{
+  "baseline_metrics": {
+    "Logistic Regression": {
+      "auc": 0.842538631554165,
+      "pr_auc": 0.7699493791358634,
+      "f1": 0.6698046599199812,
+      "threshold": 0.6,
+      "n_train": 118936,
+      "n_test": 29734,
+      "n_features": 45
+    },
+    "XGBoost": {
+      "auc": 0.8834072427086944,
+      "pr_auc": 0.8241012227893658,
+      "f1": 0.7279606507756338,
+      "threshold": 0.57,
+      "n_train": 118936,
+      "n_test": 29734,
+      "n_features": 65,
+      "scale_pos_weight": 3.0577257684828223
+    }
+  },
+  "cross_validation": {
+    "Logistic Regression": {
+      "fold_results": [
+        {
+          "model": "Logistic Regression",
+          "fold": 1,
+          "roc_auc": 0.8372646937988771,
+          "average_precision": 0.7607726731814873,
+          "f1_macro": 0.7675437736346903,
+          "brier_score": 0.1368926933246381
+        },
+        {
+          "model": "Logistic Regression",
+          "fold": 2,
+          "roc_auc": 0.8423380239307392,
+          "average_precision": 0.7673743558677284,
+          "f1_macro": 0.7670077548506449,
+          "brier_score": 0.13555112939493924
+        },
+        {
+          "model": "Logistic Regression",
+          "fold": 3,
+          "roc_auc": 0.8355995798750881,
+          "average_precision": 0.7569844039403428,
+          "f1_macro": 0.7625080724377269,
+          "brier_score": 0.13753828358949213
+        },
+        {
+          "model": "Logistic Regression",
+          "fold": 4,
+          "roc_auc": 0.8414217627101599,
+          "average_precision": 0.7633833304189508,
+          "f1_macro": 0.7678260217226061,
+          "brier_score": 0.13567076111094256
+        },
+        {
+          "model": "Logistic Regression",
+          "fold": 5,
+          "roc_auc": 0.8474835333664209,
+          "average_precision": 0.7699052929737935,
+          "f1_macro": 0.7721809086163915,
+          "brier_score": 0.1347502532159485
+        }
+      ],
+      "summary": [
+        {
+          "model": "Logistic Regression",
+          "metric": "average_precision",
+          "mean": 0.7636840112764606,
+          "std": 0.005142325011591236
+        },
+        {
+          "model": "Logistic Regression",
+          "metric": "brier_score",
+          "mean": 0.1360806241271921,
+          "std": 0.0011183097306347262
+        },
+        {
+          "model": "Logistic Regression",
+          "metric": "f1_macro",
+          "mean": 0.767413306252412,
+          "std": 0.0034330445239759175
+        },
+        {
+          "model": "Logistic Regression",
+          "metric": "roc_auc",
+          "mean": 0.840821518736257,
+          "std": 0.004662675435588715
+        }
+      ],
+      "instability_flags": []
+    },
+    "XGBoost": {
+      "fold_results": [
+        {
+          "model": "XGBoost",
+          "fold": 1,
+          "roc_auc": 0.8788168496371254,
+          "average_precision": 0.8179557580823055,
+          "f1_macro": 0.811057619150582,
+          "brier_score": 0.11385152488946915
+        },
+        {
+          "model": "XGBoost",
+          "fold": 2,
+          "roc_auc": 0.8827890395420052,
+          "average_precision": 0.8225539025941461,
+          "f1_macro": 0.8114043152436312,
+          "brier_score": 0.11391790211200714
+        },
+        {
+          "model": "XGBoost",
+          "fold": 3,
+          "roc_auc": 0.8762692704640482,
+          "average_precision": 0.8142938172867392,
+          "f1_macro": 0.8070210230303918,
+          "brier_score": 0.115407295525074
+        },
+        {
+          "model": "XGBoost",
+          "fold": 4,
+          "roc_auc": 0.8805279769981293,
+          "average_precision": 0.8167034372321071,
+          "f1_macro": 0.8081647152500567,
+          "brier_score": 0.11445716768503189
+        },
+        {
+          "model": "XGBoost",
+          "fold": 5,
+          "roc_auc": 0.885356734256229,
+          "average_precision": 0.8229484136806171,
+          "f1_macro": 0.8149049688303707,
+          "brier_score": 0.11259913444519043
+        }
+      ],
+      "summary": [
+        {
+          "model": "XGBoost",
+          "metric": "average_precision",
+          "mean": 0.818891065775183,
+          "std": 0.0037640954549339302
+        },
+        {
+          "model": "XGBoost",
+          "metric": "brier_score",
+          "mean": 0.11404660493135452,
+          "std": 0.0010210083390097629
+        },
+        {
+          "model": "XGBoost",
+          "metric": "f1_macro",
+          "mean": 0.8105105283010066,
+          "std": 0.003085804472348673
+        },
+        {
+          "model": "XGBoost",
+          "metric": "roc_auc",
+          "mean": 0.8807519741795075,
+          "std": 0.0035086665910158245
+        }
+      ],
+      "instability_flags": []
+    }
+  },
+  "pseudo_temporal": {
+    "Logistic Regression": {
+      "model": "Logistic Regression",
+      "baseline_roc_auc": 0.842538631554165,
+      "pseudo_temporal_roc_auc": 0.8498584762973117,
+      "roc_auc_difference": 0.007319844743146731,
+      "baseline_average_precision": 0.7699493791358634,
+      "pseudo_temporal_average_precision": 0.769240183036806,
+      "average_precision_difference": -0.0007091960990573964,
+      "roc_auc_drop": -0.007319844743146731,
+      "average_precision_drop": 0.0007091960990573964
+    },
+    "XGBoost": {
+      "model": "XGBoost",
+      "baseline_roc_auc": 0.8834072427086944,
+      "pseudo_temporal_roc_auc": 0.8959089608399343,
+      "roc_auc_difference": 0.012501718131239903,
+      "baseline_average_precision": 0.8241012227893658,
+      "pseudo_temporal_average_precision": 0.8330187285010695,
+      "average_precision_difference": 0.008917505711703688,
+      "roc_auc_drop": -0.012501718131239903,
+      "average_precision_drop": -0.008917505711703688
+    }
+  },
+  "feature_perturbation": {
+    "Logistic Regression": {
+      "all_results": [
+        {
+          "model": "Logistic Regression",
+          "feature": "loan_amount",
+          "perturbation": "Gaussian noise",
+          "auc": 0.8382754180785169,
+          "auc_drop_pp": 0.42632134756480644
+        },
+        {
+          "model": "Logistic Regression",
+          "feature": "loan_amount",
+          "perturbation": "Mean replacement",
+          "auc": 0.8389685948272199,
+          "auc_drop_pp": 0.3570036726945114
+        },
+        {
+          "model": "Logistic Regression",
+          "feature": "term",
+          "perturbation": "Gaussian noise",
+          "auc": 0.8425925504105068,
+          "auc_drop_pp": -0.005391885634187243
+        },
+        {
+          "model": "Logistic Regression",
+          "feature": "term",
+          "perturbation": "Mean replacement",
+          "auc": 0.8426884934517305,
+          "auc_drop_pp": -0.014986189756549528
+        },
+        {
+          "model": "Logistic Regression",
+          "feature": "income",
+          "perturbation": "Gaussian noise",
+          "auc": 0.8191871319168642,
+          "auc_drop_pp": 2.3351499637300765
+        },
+        {
+          "model": "Logistic Regression",
+          "feature": "income",
+          "perturbation": "Mean replacement",
+          "auc": 0.8261436754015905,
+          "auc_drop_pp": 1.639495615257447
+        },
+        {
+          "model": "Logistic Regression",
+          "feature": "Credit_Score",
+          "perturbation": "Gaussian noise",
+          "auc": 0.8425617265844654,
+          "auc_drop_pp": -0.002309503030040183
+        },
+        {
+          "model": "Logistic Regression",
+          "feature": "Credit_Score",
+          "perturbation": "Mean replacement",
+          "auc": 0.842531085472271,
+          "auc_drop_pp": 0.000754608189401651
+        },
+        {
+          "model": "Logistic Regression",
+          "feature": "dtir1",
+          "perturbation": "Gaussian noise",
+          "auc": 0.8421223424149099,
+          "auc_drop_pp": 0.041628913925506605
+        },
+        {
+          "model": "Logistic Regression",
+          "feature": "dtir1",
+          "perturbation": "Mean replacement",
+          "auc": 0.8413022983063254,
+          "auc_drop_pp": 0.12363332478395606
+        }
+      ],
+      "most_sensitive_feature": {
+        "model": "Logistic Regression",
+        "most_sensitive_feature": "income",
+        "most_sensitive_perturbation": "Gaussian noise",
+        "auc": 0.8191871319168642,
+        "max_auc_drop_pp": 2.3351499637300765
+      }
+    },
+    "XGBoost": {
+      "all_results": [
+        {
+          "model": "XGBoost",
+          "feature": "loan_amount",
+          "perturbation": "Gaussian noise",
+          "auc": 0.8834298565925299,
+          "auc_drop_pp": -0.002261388383550944
+        },
+        {
+          "model": "XGBoost",
+          "feature": "loan_amount",
+          "perturbation": "Mean replacement",
+          "auc": 0.8747122774594064,
+          "auc_drop_pp": 0.8694965249288034
+        },
+        {
+          "model": "XGBoost",
+          "feature": "term",
+          "perturbation": "Gaussian noise",
+          "auc": 0.8826152908541341,
+          "auc_drop_pp": 0.07919518545602688
+        },
+        {
+          "model": "XGBoost",
+          "feature": "term",
+          "perturbation": "Mean replacement",
+          "auc": 0.8808003607112411,
+          "auc_drop_pp": 0.2606881997453292
+        },
+        {
+          "model": "XGBoost",
+          "feature": "income",
+          "perturbation": "Gaussian noise",
+          "auc": 0.8819948951212773,
+          "auc_drop_pp": 0.1412347587417151
+        },
+        {
+          "model": "XGBoost",
+          "feature": "income",
+          "perturbation": "Mean replacement",
+          "auc": 0.8735052423769833,
+          "auc_drop_pp": 0.9902000331711069
+        },
+        {
+          "model": "XGBoost",
+          "feature": "Credit_Score",
+          "perturbation": "Gaussian noise",
+          "auc": 0.8835455266388019,
+          "auc_drop_pp": -0.013828393010750784
+        },
+        {
+          "model": "XGBoost",
+          "feature": "Credit_Score",
+          "perturbation": "Mean replacement",
+          "auc": 0.8836437779649634,
+          "auc_drop_pp": -0.02365352562689882
+        },
+        {
+          "model": "XGBoost",
+          "feature": "dtir1",
+          "perturbation": "Gaussian noise",
+          "auc": 0.8811367277684511,
+          "auc_drop_pp": 0.2270514940243329
+        },
+        {
+          "model": "XGBoost",
+          "feature": "dtir1",
+          "perturbation": "Mean replacement",
+          "auc": 0.8626741055889194,
+          "auc_drop_pp": 2.073313711977498
+        }
+      ],
+      "most_sensitive_feature": {
+        "model": "XGBoost",
+        "most_sensitive_feature": "dtir1",
+        "most_sensitive_perturbation": "Mean replacement",
+        "auc": 0.8626741055889194,
+        "max_auc_drop_pp": 2.073313711977498
+      }
+    }
+  },
+  "class_prior_shift": {
+    "Logistic Regression": {
+      "scenario_results": [
+        {
+          "scenario": "Scenario A",
+          "default_rate": 0.1,
+          "model": "Logistic Regression",
+          "roc_auc": 0.8346051272483328,
+          "precision": 0.5561023622047244,
+          "recall": 0.5701311806256307,
+          "f1": 0.5630293971101146
+        },
+        {
+          "scenario": "Scenario B",
+          "default_rate": 0.25,
+          "model": "Logistic Regression",
+          "roc_auc": 0.8449114238180896,
+          "precision": 0.7982809070958303,
+          "recall": 0.5871670702179177,
+          "f1": 0.6766392807316695
+        },
+        {
+          "scenario": "Scenario C",
+          "default_rate": 0.4,
+          "model": "Logistic Regression",
+          "roc_auc": 0.8433132854791314,
+          "precision": 0.8832783557472723,
+          "recall": 0.5853371447788801,
+          "f1": 0.7040857605177994
+        }
+      ],
+      "auc_range": {
+        "model": "Logistic Regression",
+        "auc_min": 0.8346051272483328,
+        "auc_max": 0.8449114238180896,
+        "auc_range": 0.01030629656975679
+      }
+    },
+    "XGBoost": {
+      "scenario_results": [
+        {
+          "scenario": "Scenario A",
+          "default_rate": 0.1,
+          "model": "XGBoost",
+          "roc_auc": 0.8765770979207472,
+          "precision": 0.5962135319677219,
+          "recall": 0.6461486713757147,
+          "f1": 0.6201775625504439
+        },
+        {
+          "scenario": "Scenario B",
+          "default_rate": 0.25,
+          "model": "XGBoost",
+          "roc_auc": 0.8871146176035208,
+          "precision": 0.8261015245434746,
+          "recall": 0.663303739574926,
+          "f1": 0.7358054166977542
+        },
+        {
+          "scenario": "Scenario C",
+          "default_rate": 0.4,
+          "model": "XGBoost",
+          "roc_auc": 0.8831198522298238,
+          "precision": 0.9020356234096693,
+          "recall": 0.6557087607196906,
+          "f1": 0.759396299902629
+        }
+      ],
+      "auc_range": {
+        "model": "XGBoost",
+        "auc_min": 0.8765770979207472,
+        "auc_max": 0.8871146176035208,
+        "auc_range": 0.01053751968277361
+      }
+    }
+  },
+  "threshold_sensitivity": {
+    "Logistic Regression": {
+      "curve_results": [
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.1,
+          "precision": 0.2506086896882823,
+          "recall": 0.9972707423580786,
+          "f1": 0.40055907259722107
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.15,
+          "precision": 0.2673860465116279,
+          "recall": 0.9806222707423581,
+          "f1": 0.42019705873753765
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.2,
+          "precision": 0.29592917355021814,
+          "recall": 0.9533296943231441,
+          "f1": 0.45165669953127524
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.25,
+          "precision": 0.3336329139205113,
+          "recall": 0.9118449781659389,
+          "f1": 0.48852171370083347
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.3,
+          "precision": 0.37887824567745043,
+          "recall": 0.8582150655021834,
+          "f1": 0.5256822836126551
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.35,
+          "precision": 0.4378627771989879,
+          "recall": 0.8029475982532751,
+          "f1": 0.5666955600500818
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.4,
+          "precision": 0.5097728965003723,
+          "recall": 0.7474072052401747,
+          "f1": 0.6061310314298363
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.45,
+          "precision": 0.5850893266147503,
+          "recall": 0.697188864628821,
+          "f1": 0.636239103362391
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.5,
+          "precision": 0.6592094427669504,
+          "recall": 0.6554312227074236,
+          "f1": 0.6573149035171754
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.55,
+          "precision": 0.7217696853537774,
+          "recall": 0.6166757641921398,
+          "f1": 0.6650967694458754
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.6,
+          "precision": 0.7877837239343052,
+          "recall": 0.5825600436681223,
+          "f1": 0.6698046599199812
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.65,
+          "precision": 0.8480959394066905,
+          "recall": 0.5500818777292577,
+          "f1": 0.6673288635046768
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.7,
+          "precision": 0.8982971775134126,
+          "recall": 0.5255185589519651,
+          "f1": 0.6631080499354284
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.75,
+          "precision": 0.9373579186663299,
+          "recall": 0.5064137554585153,
+          "f1": 0.6575706565074865
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.8,
+          "precision": 0.9662070829954041,
+          "recall": 0.4877183406113537,
+          "f1": 0.6482270789879387
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.85,
+          "precision": 0.9826901248581158,
+          "recall": 0.47257096069869,
+          "f1": 0.6382233689642463
+        },
+        {
+          "model": "Logistic Regression",
+          "threshold": 0.9,
+          "precision": 0.9937406855439642,
+          "recall": 0.45496724890829693,
+          "f1": 0.6241692408499485
+        }
+      ],
+      "band_summary": {
+        "model": "Logistic Regression",
+        "saved_threshold": 0.6,
+        "band_low": 0.5499999999999999,
+        "band_high": 0.65,
+        "precision_at_saved": 0.7877837239343052,
+        "recall_at_saved": 0.5825600436681223,
+        "precision_band_min": 0.7217696853537774,
+        "precision_band_max": 0.8480959394066905,
+        "recall_band_min": 0.5500818777292577,
+        "recall_band_max": 0.6166757641921398,
+        "max_abs_precision_change": 0.06601403858052779,
+        "max_abs_recall_change": 0.03411572052401746
+      }
+    },
+    "XGBoost": {
+      "curve_results": [
+        {
+          "model": "XGBoost",
+          "threshold": 0.1,
+          "precision": 0.26014779907893326,
+          "recall": 0.9944050218340611,
+          "f1": 0.41240555759925296
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.15,
+          "precision": 0.29367953254876145,
+          "recall": 0.9739355895196506,
+          "f1": 0.451280429971546
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.2,
+          "precision": 0.33818217319144783,
+          "recall": 0.9454148471615721,
+          "f1": 0.49816639102610194
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.25,
+          "precision": 0.3922962962962963,
+          "recall": 0.9033842794759825,
+          "f1": 0.5470396231872082
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.3,
+          "precision": 0.45926956012588743,
+          "recall": 0.8563045851528385,
+          "f1": 0.5978752798818542
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.35,
+          "precision": 0.5282283080740938,
+          "recall": 0.8133187772925764,
+          "f1": 0.640481435710064
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.4,
+          "precision": 0.6003818008272351,
+          "recall": 0.7725163755458515,
+          "f1": 0.6756579339977323
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.45,
+          "precision": 0.6681930693069307,
+          "recall": 0.7367631004366813,
+          "f1": 0.7008047767393562
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.5,
+          "precision": 0.732762312633833,
+          "recall": 0.7004639737991266,
+          "f1": 0.7162492150980255
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.55,
+          "precision": 0.7955872809863724,
+          "recall": 0.6692139737991266,
+          "f1": 0.7269493032908391
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.6,
+          "precision": 0.847814355099838,
+          "recall": 0.6431495633187773,
+          "f1": 0.7314347792348879
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.65,
+          "precision": 0.8853095284300407,
+          "recall": 0.6225436681222707,
+          "f1": 0.7310311673744091
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.7,
+          "precision": 0.9152858326429163,
+          "recall": 0.6030294759825328,
+          "f1": 0.7270483711747285
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.75,
+          "precision": 0.9378114842903575,
+          "recall": 0.5906113537117904,
+          "f1": 0.724776019425605
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.8,
+          "precision": 0.9581714285714286,
+          "recall": 0.5720524017467249,
+          "f1": 0.7163975049132701
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.85,
+          "precision": 0.9759862778730704,
+          "recall": 0.5435316593886463,
+          "f1": 0.6982207029538084
+        },
+        {
+          "model": "XGBoost",
+          "threshold": 0.9,
+          "precision": 0.9930051116491795,
+          "recall": 0.5036844978165939,
+          "f1": 0.6683567224988682
+        }
+      ],
+      "band_summary": {
+        "model": "XGBoost",
+        "saved_threshold": 0.57,
+        "band_low": 0.5199999999999999,
+        "band_high": 0.62,
+        "precision_at_saved": 0.8170545269237303,
+        "recall_at_saved": 0.6563864628820961,
+        "precision_band_min": 0.7577265189205488,
+        "precision_band_max": 0.8648396718866518,
+        "recall_band_min": 0.6330513100436681,
+        "recall_band_max": 0.6858624454148472,
+        "max_abs_precision_change": 0.0593280080031815,
+        "max_abs_recall_change": 0.029475982532751077
+      }
+    }
+  },
+  "bootstrap_confidence_intervals": {
+    "Logistic Regression": {
+      "distribution_summary": [
+        {
+          "model": "Logistic Regression",
+          "metric": "roc_auc",
+          "bootstrap_mean": 0.8423661682611315,
+          "ci_low": 0.8367080358490304,
+          "ci_high": 0.8484667792476105
+        },
+        {
+          "model": "Logistic Regression",
+          "metric": "average_precision",
+          "bootstrap_mean": 0.7696909853132484,
+          "ci_low": 0.7621411769366259,
+          "ci_high": 0.7779939682750504
+        },
+        {
+          "model": "Logistic Regression",
+          "metric": "f1",
+          "bootstrap_mean": 0.6694237528781516,
+          "ci_low": 0.6597641199944166,
+          "ci_high": 0.6789618588064742
+        }
+      ]
+    },
+    "XGBoost": {
+      "distribution_summary": [
+        {
+          "model": "XGBoost",
+          "metric": "roc_auc",
+          "bootstrap_mean": 0.8833324919802211,
+          "ci_low": 0.8787182716049111,
+          "ci_high": 0.8883973180276827
+        },
+        {
+          "model": "XGBoost",
+          "metric": "average_precision",
+          "bootstrap_mean": 0.8239901308832238,
+          "ci_low": 0.8172335541062588,
+          "ci_high": 0.8307779988092275
+        },
+        {
+          "model": "XGBoost",
+          "metric": "f1",
+          "bootstrap_mean": 0.7276948353458996,
+          "ci_low": 0.7188689855038637,
+          "ci_high": 0.7362975299904878
+        }
+      ]
+    }
+  },
+  "final_summary_table": [
+    {
+      "model": "Logistic Regression",
+      "cv_auc_mean_std": "0.841 \u00b1 0.005",
+      "pseudo_temporal_auc_drop": -0.007319844743146731,
+      "most_sensitive_feature": "income (Gaussian noise)",
+      "class_prior_auc_range": 0.01030629656975679,
+      "bootstrap_auc_ci": "[0.837, 0.848]",
+      "threshold_sensitivity_band": "Precision \u0394\u22640.066; Recall \u0394\u22640.034"
+    },
+    {
+      "model": "XGBoost",
+      "cv_auc_mean_std": "0.881 \u00b1 0.004",
+      "pseudo_temporal_auc_drop": -0.012501718131239903,
+      "most_sensitive_feature": "dtir1 (Mean replacement)",
+      "class_prior_auc_range": 0.01053751968277361,
+      "bootstrap_auc_ci": "[0.879, 0.888]",
+      "threshold_sensitivity_band": "Precision \u0394\u22640.059; Recall \u0394\u22640.029"
+    }
+  ],
+  "thesis_interpretation": "The robustness analysis suggests that both models retain meaningful predictive structure beyond the original random test split, but XGBoost remains the stronger and generally more stable model overall. In cross-validation, XGBoost achieves the higher mean ROC-AUC (0.881) than Logistic Regression (0.841) with similarly modest fold-to-fold dispersion. The pseudo-temporal structural split and the feature perturbation analysis show where each model becomes more sensitive to distributional changes, so these findings should be reported as robustness evidence with a clear caveat that the dataset does not support a true temporal validation. Likewise, the class-prior and threshold analyses indicate that ranking performance is more stable than threshold-dependent metrics, which means deployment conclusions should emphasize calibration and operating-point sensitivity rather than ROC-AUC alone."
+}

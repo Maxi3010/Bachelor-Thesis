@@ -16,13 +16,14 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Local data and generated artifacts
+# Local data and large processed matrices
 data/*.csv
-outputs/
+outputs/data/
 
 # Model artifacts
 *.joblib
 *.pkl
+!outputs/models/**/*.joblib
 
 # Archives
 *.zip
