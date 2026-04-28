@@ -5,20 +5,22 @@ Loan-default prediction with model comparison and SHAP interpretation.
 ## Project Layout
 
 ```text
-data/        local raw datasets, ignored by git
+data/        raw dataset plus model-ready feature matrices, targets, and metadata
 notebooks/   analysis and modeling steps
-outputs/     generated figures, models, and processed data
+outputs/     generated figures, models, metrics, tables, and explanation artifacts
 ```
 
 Generated outputs are grouped by artifact type:
 
 ```text
-outputs/data/             processed feature matrices and targets
+data/logistic/            logistic-regression feature matrices
+data/xgboost/             XGBoost feature matrices
+data/targets/             train/test target vectors
+data/metadata/            preprocessing metadata
 outputs/metrics/          CV results, thresholds, and evaluation summaries
 outputs/tables/           analysis summary tables
 outputs/models/           trained model files
 outputs/figures/          EDA, model, comparison, SHAP, and robustness plots
-outputs/metadata/         preprocessing metadata
 outputs/explainability/   SHAP tables and explanation artifacts
 ```
 

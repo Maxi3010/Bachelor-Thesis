@@ -711,22 +711,22 @@
           "model": "Logistic Regression",
           "metric": "roc_auc",
           "bootstrap_mean": 0.8423661682611315,
-          "ci_low": 0.8367080358490304,
-          "ci_high": 0.8484667792476105
+          "ci_low": 0.8368422391789206,
+          "ci_high": 0.8481428434401628
         },
         {
           "model": "Logistic Regression",
           "metric": "average_precision",
           "bootstrap_mean": 0.7696909853132484,
-          "ci_low": 0.7621411769366259,
-          "ci_high": 0.7779939682750504
+          "ci_low": 0.7620655068426782,
+          "ci_high": 0.7778385199259489
         },
         {
           "model": "Logistic Regression",
           "metric": "f1",
           "bootstrap_mean": 0.6694237528781516,
-          "ci_low": 0.6597641199944166,
-          "ci_high": 0.6789618588064742
+          "ci_low": 0.6595412820901805,
+          "ci_high": 0.6787376234944501
         }
       ]
     },
@@ -736,22 +736,22 @@
           "model": "XGBoost",
           "metric": "roc_auc",
           "bootstrap_mean": 0.8833324919802211,
-          "ci_low": 0.8787182716049111,
-          "ci_high": 0.8883973180276827
+          "ci_low": 0.8787570736618224,
+          "ci_high": 0.8881915465317093
         },
         {
           "model": "XGBoost",
           "metric": "average_precision",
           "bootstrap_mean": 0.8239901308832238,
-          "ci_low": 0.8172335541062588,
-          "ci_high": 0.8307779988092275
+          "ci_low": 0.8170086283705879,
+          "ci_high": 0.8307458601807061
         },
         {
           "model": "XGBoost",
           "metric": "f1",
           "bootstrap_mean": 0.7276948353458996,
-          "ci_low": 0.7188689855038637,
-          "ci_high": 0.7362975299904878
+          "ci_low": 0.7189834471124248,
+          "ci_high": 0.7362105731500522
         }
       ]
     }
@@ -776,5 +776,5 @@
       "threshold_sensitivity_band": "Precision \u0394\u22640.059; Recall \u0394\u22640.029"
     }
   ],
-  "thesis_interpretation": "The robustness analysis suggests that both models retain meaningful predictive structure beyond the original random test split, but XGBoost remains the stronger and generally more stable model overall. In cross-validation, XGBoost achieves the higher mean ROC-AUC (0.881) than Logistic Regression (0.841) with similarly modest fold-to-fold dispersion. The pseudo-temporal structural split and the feature perturbation analysis show where each model becomes more sensitive to distributional changes, so these findings should be reported as robustness evidence with a clear caveat that the dataset does not support a true temporal validation. Likewise, the class-prior and threshold analyses indicate that ranking performance is more stable than threshold-dependent metrics, which means deployment conclusions should emphasize calibration and operating-point sensitivity rather than ROC-AUC alone."
+  "robustness_interpretation": "The robustness analysis suggests that both models retain meaningful predictive structure beyond the original random test split, but XGBoost remains the stronger and generally more stable model overall. In cross-validation, XGBoost achieves the higher mean ROC-AUC (0.881) than Logistic Regression (0.841) with similarly modest fold-to-fold dispersion. Pseudo-temporal and perturbation checks highlight sensitivity to distribution shifts; this is not a true temporal validation. Likewise, the class-prior and threshold analyses indicate that ranking performance is more stable than threshold-dependent metrics, which means deployment conclusions should emphasize calibration and operating-point sensitivity rather than ROC-AUC alone."
 }
