@@ -1,0 +1,7 @@
+,baseline,deeper_tree,lower_learning_rate,shallow_tree,stronger_regularization,stronger_subsampling
+baseline,1.0,1.0,1.0,1.0,1.0,1.0
+deeper_tree,1.0,1.0,1.0,1.0,1.0,1.0
+lower_learning_rate,1.0,1.0,1.0,1.0,1.0,1.0
+shallow_tree,1.0,1.0,1.0,1.0,1.0,1.0
+stronger_regularization,1.0,1.0,1.0,1.0,1.0,1.0
+stronger_subsampling,1.0,1.0,1.0,1.0,1.0,1.0
