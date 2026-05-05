@@ -24,6 +24,8 @@ outputs/figures/          EDA, model, comparison, SHAP, and robustness plots
 outputs/explainability/   SHAP tables and explanation artifacts
 ```
 
+The final model training uses the train/test preprocessed feature matrices in `data/logistic/` and `data/xgboost/`, together with the corresponding target vectors in `data/targets/`.
+
 ## Run Order
 
 Run in this order:
